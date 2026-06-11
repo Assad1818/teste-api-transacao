@@ -1,7 +1,6 @@
 package com.guilhermeAssad.teste_api_transacao.modules.transacao;
 
 import com.guilhermeAssad.teste_api_transacao.modules.estatistica.EstatisticaResponse;
-import com.guilhermeAssad.teste_api_transacao.modules.transacao.TransacaoRequest;
 import org.springframework.stereotype.Service;
 
 import java.math.BigDecimal;
